@@ -1,0 +1,114 @@
+:root {
+    --m3-surface: #f7f9fc;
+    --m3-container: #e9eef6;
+    --m3-primary: #0061a4;
+    --m3-on-primary: #ffffff;
+    --m3-secondary-container: #d1e4ff;
+    --m3-on-secondary: #001d36;
+    --m3-tertiary: #b12900;
+}
+
+body { 
+    background-color: var(--m3-surface); 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    height: 100vh; 
+    margin: 0;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+}
+body { 
+    background-color: var(--m3-surface); 
+    display: flex; 
+    flex-direction: column; /* ADICIONE ESTA LINHA */
+    justify-content: center; 
+    align-items: center; 
+    height: 100vh; 
+    margin: 0;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    gap: 20px; /* ISSO CRIA UM ESPAÇO ENTRE O TÍTULO E A CALC */
+}
+.calculadora { 
+    background-color: var(--m3-container); 
+    padding: 24px; 
+    border-radius: 28px; 
+    width: 300px; 
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+#visor { 
+    width: 100%; 
+    height: 80px; 
+    background: transparent;
+    color: #1a1c1e;
+    border: none; 
+    text-align: right; 
+    font-size: 3rem; 
+    margin-bottom: 10px; 
+    padding: 10px; 
+    box-sizing: border-box;
+    outline: none;
+}
+
+.botoes { 
+    display: grid; 
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 12px; 
+}
+
+button { 
+    height: 64px;
+    border-radius: 16px; 
+    border: none; 
+    cursor: pointer; 
+    background: #ffffff; 
+    color: #1a1c1e;
+    font-size: 1.4rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+button:hover { 
+    filter: brightness(0.95);
+    transform: scale(0.98);
+}
+
+.btn-op {
+    background-color: var(--m3-secondary-container);
+    color: var(--m3-on-secondary);
+}
+
+.btn-igual { 
+    background-color: var(--m3-primary); 
+    color: var(--m3-on-primary);
+    border-radius: 24px;
+}
+
+.btn-limpar { 
+    color: var(--m3-tertiary);
+}
+/* Este código só funciona se o sistema estiver em Dark Mode */
+@media (prefers-color-scheme: dark) {
+    body {
+        background-color: #0d0d0d; /* Fundo Preto */
+    }
+    .calculadora {
+        background-color: #1a1a1a; /* Corpo escuro */
+        color: white;
+    }
+    #visor {
+        background-color: #333;
+        color: #00d4ff; /* Azul neon da Pixel Reverso */
+    }
+}
+/* Se o ecrã for menor que 480px (tamanho de um telemóvel) */
+@media (max-width: 480px) {
+    .calculadora {
+        width: 90%; /* Ocupa quase toda a largura do telemóvel */
+        padding: 10px;
+    }
+    button {
+        height: 50px; /* Botões um pouco menores para caberem */
+        font-size: 1.2rem;
+    }
+}
