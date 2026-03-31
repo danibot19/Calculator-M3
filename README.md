@@ -24,3 +24,11 @@ To view and run this project locally on your machine, follow these steps:
    Open your VS Code terminal and run:
    ```bash
    git clone [https://github.com/danibot19/Calculator-M3.git](https://github.com/danibot19/Calculator-M3.git)
+## 📧 Contact & Contribution
+
+If you have any questions, suggestions, or would like to contribute to this project, please reach out to us:
+
+* **Email:** danifoxtrot12@gmail.com
+* **Issues:** You can also open an "Issue" in this repository to report bugs or request new features.
+
+**Developed by Daniel Felipe** | *Founder of Pixel Reverse*
